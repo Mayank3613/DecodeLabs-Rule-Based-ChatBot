@@ -164,11 +164,11 @@ By participating in this project, you agree to follow and uphold these standards
 
 For questions regarding this Code of Conduct, please contact the project maintainer.
 
-**Project:** Enhanced Rule-Based AI Chatbot
+**Project:** DecodeLabs Rule-Based ChatBot
 
-**Maintainer:** Kommineni Pranav
+**Maintainer:** Mayank3613
 
-**GitHub Repository:** [Add Repository URL Here]
+**GitHub Repository:** [https://github.com/Mayank3613/DecodeLabs-Rule-Based-ChatBot](https://github.com/Mayank3613/DecodeLabs-Rule-Based-ChatBot)
 
 ---
 

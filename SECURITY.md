@@ -238,13 +238,13 @@ Users should regularly check for updates and upgrade when security patches are r
 
 For security-related concerns, please contact:
 
-**Project:** Enhanced Rule-Based AI Chatbot
+**Project:** DecodeLabs Rule-Based ChatBot
 
-**Maintainer:** Kommineni Pranav
+**Maintainer:** Mayank3613
 
-**Email:** your-email@example.com
+**Email:** mayug3613@gmail.com
 
-**GitHub:** https://github.com/your-username/your-repository
+**GitHub:** https://github.com/Mayank3613/DecodeLabs-Rule-Based-ChatBot
 
 ---
 
